@@ -16,8 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from portifolio.views import campos_portifolio
 
 urlpatterns = [
+    path('', campos_portifolio, name='home'),
     path('admin/', admin.site.urls),
-    path('portifolio/', include('portifolio.urls'))
+    path('portifolio/', include('portifolio.urls')),
 ]
