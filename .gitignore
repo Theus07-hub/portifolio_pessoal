@@ -1,0 +1,9 @@
+# Python / Django
+.venv/
+__pycache__/
+db.sqlite3
+media/
+*.pyc
+
+# Vídeos
+portifolio/static/video/

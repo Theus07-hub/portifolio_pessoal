@@ -1,0 +1,263 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    <title>Matheus Campos // Tech Portfolio</title>
+</head>
+
+<body>
+    <header class="header-container">
+        <div class="header-info">
+            <h1 class="nameP">Matheus O. Campos</h1>
+            <p class="cargoP">Suporte de TI Jr. & Infraestrutura | Desenvolvedor em Formação (Python/DB)</p>
+        </div>
+        <nav class="socialMedia">
+            <a href="https://linkedin.com/in/matheus-campos-860068276" target="_blank"><span>//</span> LinkedIn</a>
+            <a href="https://github.com/Theus07-hub" target="_blank"><span>//</span> GitHub</a>
+            <a href="{% static '/docs/curriculo_Matheus_Campos.pdf' %}" download="curriculo_Matheus_Campos.pdf"
+                target="_blank" class="btn-cv"><span>//</span>
+                Baixar
+                Currículo</a>
+        </nav>
+    </header>
+
+    <section class="profile-section">
+        <div class="profile-card">
+            <div class="profile-img-wrapper">
+                <img src="{% static 'IMG/profile_portifolio.jpeg' %}" alt="Foto de perfil de Matheus Campos">
+                <div class="img-glow"></div>
+            </div>
+            <div class="profile-bio">
+                <div class="bio-tag">&lt; Profile /&gt;</div>
+                <h2>Sobre Mim</h2>
+                <p>
+                    Atualmente atuo como <strong>Suporte de TI Jr. na Morelate Distribuidora</strong>, onde garanto a
+                    estabilidade da infraestrutura, gerencio chamados via GLPI e dou suporte direto aos usuários.
+                    Paralelamente, estou cursando o 5º semestre de <strong>Análise e Desenvolvimento de Sistemas na
+                        UNIFIEO</strong>.
+                </p>
+                <p>
+                    Minha paixão pela tecnologia me levou a estudar desenvolvimento web e programação (<strong>Python,
+                        PHP e
+                        MySQL</strong>). Grosso modo, uno a minha vivência sólida em suporte técnico com o
+                    desenvolvimento
+                    de software, criando protótipos e soluções web voltadas para o comércio e automação de processos.
+                </p>
+                <p class="languages">
+                    <em>Idiomas:</em> Português (Nativo) | Espanhol (Técnico) | Inglês (Técnico).
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="tech-divider"></div>
+
+    <section class="projects-showcase">
+        <div class="showcase-container-grid">
+
+            <!-- DIV 1: Projetos Lançados -->
+            <div class="project-category-card">
+                <div class="category-header">
+                    <span class="section-tag">&lt; Projetos Lançados /&gt;</span>
+                    <h3>Sistemas & Inovações Próprias</h3>
+                </div>
+                <div class="vitrine-container">
+                    <div class="vitrine-item">
+                        <span class="vitrine-title">Bloco de Notas (GBY)</span>
+                        <a href="#" class="vitrine-circle project-trigger" data-title="Bloco de Notas (GBY)"
+                            data-desc="Aplicação em Flask e MySQL com padrão Repository e gerenciamento de notas."
+                            data-img="{% static 'IMG/site-gby.jpeg' %}" data-video="{% static 'video/video_gby.mp4' %}">
+                            <img src="{% static 'IMG/icon_hellokitty.jpeg' %}" alt="Bloco de notas">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIV 2: Sites de Parcerias -->
+            <div class="project-category-card">
+                <div class="category-header">
+                    <span class="section-tag">&lt; Sites de Parcerias /&gt;</span>
+                    <h3>Clientes & Projetos Colaborativos</h3>
+                </div>
+                <div class="vitrine-container">
+                    <div class="vitrine-item">
+                        <span class="vitrine-title">Portfólio JMELLO</span>
+                        <a href="#" class="vitrine-circle project-trigger" data-title="Portfólio JMELLO"
+                            data-desc="Sistema completo em Django para fotógrafo esportivo, com painel ADM, galeria pública e upload via Cloudinary."
+                            data-img="{% static 'IMG/site-jmello.jpg' %}"
+                            data-video="{% static 'video/video_pictures.mp4' %}">
+                            <img src="{% static 'IMG/icon_jmello.jpeg' %}" alt="Portfólio JMELLO">
+                        </a>
+                    </div>
+
+                    <div class="vitrine-item">
+                        <span class="vitrine-title">Em Breve</span>
+                        <a href="#" class="vitrine-circle project-trigger" data-title="?"
+                            data-desc="Outra parceria em breve!" data-img="{% static '' %}"
+                            data-video="{% static '' %}">
+                            <img src="{% static '' %}" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <div class="tech-divider"></div>
+
+    <section class="projects-showcase lab-section">
+        <div class="showcase-header">
+            <span class="section-tag lab-tag">&lt; Laboratório /&gt;</span>
+            <h2>Projetos em Desenvolvimento & Back-end (W.I.P)</h2>
+        </div>
+
+        <div class="lab-container">
+            <div class="lab-card">
+                <div class="lab-card-header">
+                    <span class="lab-title">Sistema de Chamados (Helpdesk)</span>
+                    <span class="status-badge">🟡 Em Desenvolvimento</span>
+                </div>
+                <p class="lab-desc">
+                    Aplicação relacional com modelo de dados em <strong>MySQL</strong> (tabelas <code>usuarios</code> e
+                    <code>chamados</code> com chave estrangeira e auto-incremento personalizado) e estrutura web em
+                    <strong>Flask</strong>. Desenvolvido para simular um fluxo real de atendimento de suporte de TI.
+                </p>
+                <div class="tech-pills">
+                    <span class="pill">Python</span>
+                    <span class="pill">Flask</span>
+                    <span class="pill">MySQL (Relacional)</span>
+                    <span class="pill">Foreign Keys</span>
+                </div>
+                <div class="lab-actions">
+                    <a href="https://github.com/Theus07-hub/sistema_de_chamados" target="_blank"
+                        class="btn-lab"><span>//</span> Ver no
+                        GitHub</a>
+                </div>
+            </div>
+
+            <div class="lab-card">
+                <div class="lab-card-header">
+                    <span class="lab-title">Sistema de Agendamentos em Python</span>
+                    <span class="status-badge">🟡 Em Desenvolvimento</span>
+                </div>
+                <p class="lab-desc">
+                    Sistema interativo em <strong>Python puro</strong> utilizando <code>mysql.connector</code> com menu
+                    completo via terminal para criação de cadastros, agendamentos por data/hora, listagem e exclusão com
+                    transações seguras (<code>commit</code>).
+                </p>
+                <div class="tech-pills">
+                    <span class="pill">Python</span>
+                    <span class="pill">MySQL Connector</span>
+                    <span class="pill">CLI / Lógica</span>
+                    <span class="pill">CRUD Completo</span>
+                </div>
+                <div class="lab-actions">
+                    <a href="https://github.com/Theus07-hub/sistema_de_agendamento" target="_blank"
+                        class="btn-lab"><span>//</span> Ver no
+                        GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="projectModal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close">&times;</button>
+
+            <h2 id="modalTitle">Título do Projeto</h2>
+            <p id="modalDesc">Descrição detalhada do projeto...</p>
+
+            <div class="modal-media-container">
+                <div class="media-box">
+                    <h4>Prévia em Imagem</h4>
+                    <img id="modalImage" src="" alt="Imagem do Projeto">
+                </div>
+
+                <div class="media-box">
+                    <h4>Demonstração em Vídeo</h4>
+                    <video id="modalVideo" controls>
+                        <source id="modalVideoSource" src="" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tech-divider"></div>
+
+    <section class="myjob">
+        <div class="job-content">
+            <span class="job-tag">&lt; Experience /&gt;</span>
+            <h1>Morelate Distribuidora de Auto Peças Ltda.</h1>
+            <h2><strong>Como funciona minha atividade na empresa?</strong></h2><br>
+            <p>
+                Experiência prática em suporte técnico corporativo na <strong><a
+                        href="https://www.morelate.com.br/sobre">Morelate Distribuidora</a></strong>.
+                Responsável por assegurar
+                o funcionamento do parque tecnológico da empresa, realizando a montagem, configuração e entrega de
+                computadores para colaboradores. Atuação dedicada no suporte a softwares corporativos (com ênfase no
+                sistema Jacsys) e troubleshooting em infraestrutura, unindo agilidade no atendimento ao usuário e
+                eficiência técnica.
+            </p>
+        </div>
+    </section>
+
+    <div class="tech-divider"></div>
+
+    <section class="education-section">
+        <div class="education-content">
+            <span class="education-tag">&lt; Education & Certifications /&gt;</span>
+            <h1>Formação Acadêmica & Capacitações</h1>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <h3>Análise e Desenvolvimento de Sistemas</h3>
+                    <p class="edu-place"><strong><a href="https://unifieo.br/sobre">UNIFIEO</a></strong> — 5º Semestre
+                    </p>
+                    <p class="edu-desc">Formação superior com foco em engenharia de software, algoritmos, banco de dados
+                        e arquitetura de sistemas.</p>
+                </div>
+                <div class="edu-card">
+                    <h3>Python & Banco de Dados (MySQL)</h3>
+                    <p class="edu-place">Santander Open Academy / Estudos Autônomos</p>
+                    <p class="edu-desc">Capacitação avançada em lógica de programação, orientação a objetos, automação e
+                        persistência relacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tech-divider"></div>
+
+    <footer class="terminal-footer">
+        <div class="terminal-box">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">matheus@portfolio:~#</span>
+            </div>
+            <div class="terminal-body">
+                <p><span class="cmd-prompt">&gt;</span> status: <span class="cmd-highlight">Disponível para novos
+                        desafios e oportunidades</span></p>
+                <p><span class="cmd-prompt">&gt;</span> contato: <a href="mailto:oliveiracampos797@gmail.com"
+                        class="cmd-link">oliveiracampos797@gmail.com</a></p>
+                <p><span class="cmd-prompt">&gt;</span> socials: <a href="https://github.com/Theus07-hub"
+                        target="_blank" class="cmd-link">GitHub</a> | <a
+                        href="https://linkedin.com/in/matheus-campos-860068276" target="_blank"
+                        class="cmd-link">LinkedIn</a></p>
+                <p class="terminal-cursor">&gt; _</p>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Matheus Oliveira Campos // Portfolio Pessoal. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/script.js' %}"></script>
+</body>
+
+</html>
