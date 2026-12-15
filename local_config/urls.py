@@ -16,10 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from django.views.generic import RedirectView
 from portifolio.views import campos_portifolio
 
 urlpatterns = [
     path('', campos_portifolio, name='home'),
     path('admin/', admin.site.urls),
     path('portifolio/', include('portifolio.urls')),
+    # Redirecionar qualquer rota inválida de volta para a página inicial
+    path('<path:undefined_path>', RedirectView.as_view(url='/', permanent=False)),
 ]
